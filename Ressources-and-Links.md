@@ -1,2 +1,5 @@
 ### [www.wizmo.co.uk](https://www.wizmo.co.uk/blog/blog.htm?url=migrating_ha_sqlite_to_timescaledb.md)
 This guide describes how to migrate only long-term statistics but discanrds short-term history to start fresh. It details a specific workflow using DB Browser for SQLite to manually strip the database before import and provides the manual SQL commands required to fix sequence ID errors that often cause issues after using pgloader.
+
+### [cristian.livadaru.net](https://cristian.livadaru.net/home-assistant-grafana/#timescaledb-to-the-rescue)
+This article describes an alternative approach that utilizes the LTSS (Long Time State Storage) custom component to push sensor data to a separate TimescaleDB instance alongside the standard SQLite database, rather than replacing it. It focuses on a Docker-based setup for TimescaleDB and Grafana and provides extensive details on visualization, including specific SQL queries for typecasting sensor states, using Regex to clean entity names, and configuring alerts directly within Grafana.
