@@ -3,3 +3,6 @@ This guide describes how to migrate only long-term statistics but discanrds shor
 
 ### [cristian.livadaru.net](https://cristian.livadaru.net/home-assistant-grafana/#timescaledb-to-the-rescue)
 This article describes an alternative approach that utilizes the LTSS (Long Time State Storage) custom component to push sensor data to a separate TimescaleDB instance alongside the standard SQLite database, rather than replacing it. It focuses on a Docker-based setup for TimescaleDB and Grafana and provides extensive details on visualization, including specific SQL queries for typecasting sensor states, using Regex to clean entity names, and configuring alerts directly within Grafana.
+
+### [www.doiotyourself.com](https://www.doiotyourself.com/how-to/migrate-home-assistant-data-to-timescaledb)
+This site describes a comprehensive approach for both migrating from SQLite and upgrading existing TimescaleDB instances (e.g., pg15 to pg17). It details an "offline" migration method using pgloader with a physical copy of the SQLite file to ensure consistency, and uniquely covers how to export/import data via CSV files to handle database version upgrades or recovery scenarios where a direct update isn't possible.
